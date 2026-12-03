@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="The same illustrated gray cat resting on a soft pink bed">
+<rect width="600" height="600" fill="#f4eee5"/>
+<path d="M390 0H600V351H390Z" fill="#fcf8ee"/>
+<path d="M390 0V351H600M490 0V351M390 166H600" stroke="#e4d8c6" stroke-width="10" fill="none"/>
+<path d="M390 351L145 553H600V351Z" fill="#f9f3e7"/>
+<ellipse cx="301" cy="489" rx="222" ry="76" fill="#dcb9b3"/>
+<ellipse cx="301" cy="466" rx="218" ry="62" fill="#eacec6"/>
+<path d="M167 451Q178 352 283 370Q356 347 412 425Q458 485 365 497H224Q147 496 167 451Z" fill="#a6a69f"/>
+<path d="M200 470Q129 473 151 424" stroke="#93958d" stroke-width="36" fill="none" stroke-linecap="round"/>
+<path d="M278 408Q302 370 328 411L376 474Q330 499 276 477Z" fill="#e2ded4"/>
+<path d="M253 331L233 231L295 266Q324 260 353 270L404 229L394 332Q388 392 326 399Q254 394 253 331Z" fill="#a6a69f"/>
+<path d="M249 254L260 295L282 279M362 282L390 254L383 300" fill="#d6bdb8"/>
+<path d="M307 271L314 296M332 270L332 293" stroke="#85867f" stroke-width="8" stroke-linecap="round"/>
+<path d="M278 331Q288 320 298 331M348 331Q358 320 368 331" stroke="#545650" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M314 351L328 351L321 359Z" fill="#b78f87"/>
+<path d="M321 359V367M321 367Q313 376 307 368M321 367Q329 376 335 368M280 357L238 350M278 368L233 371M363 357L404 350M365 368L409 371" fill="none" stroke="#777970" stroke-width="2" stroke-linecap="round"/>
+<path d="M325 454Q360 469 392 463" fill="none" stroke="#85867f" stroke-width="3"/>
+<path d="M89 531Q194 563 285 547M400 536Q446 529 476 514" fill="none" stroke="#cba39b" stroke-width="3" stroke-linecap="round"/>
+</svg>

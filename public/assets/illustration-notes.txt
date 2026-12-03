@@ -1,0 +1,15 @@
+Generation mode: built-in image_gen tool (not CLI).
+Purpose: Illustrative before-and-after example for an animal rescue website prototype. This generated illustration is not a photograph or evidence of a real rescue.
+Source output: /Users/lintongye/.codex/generated_images/01a1e8fa-52e1-7703-95dd-c10d9fb00246/exec-c4c52c31-02e9-4bc1-828a-f52fb02af2cb.png
+Site asset: public/assets/hero-rescue.png
+Usage: Two equal-width panels. The left half represents before care, the right half represents after care. Display the original or use CSS background-position for each half; do not label as actual rescue photos.
+
+Final prompt:
+Use case: illustration-story
+Asset type: website hero illustration and two-panel before/after comparison for a minimalist animal rescue website.
+Primary request: Generate ONE landscape 2:1 diptych illustration with two equal-width panels meeting at the exact center, no gutters or graphic frames. The same small warm gray and tan mixed-breed dog with floppy ears and a distinctive white chest is the subject of both panels. Left panel: the dog sits cautiously beside a quiet pale concrete wall outdoors before rescue. Right panel: the same dog rests relaxed on a muted blush pink blanket beside a sunlit window after care. Both dogs occupy comparable central-lower positions within their panels, with similar scale and camera angle so each half can separately fill a comparison slider.
+Style/medium: Sophisticated editorial watercolor and fine graphite pencil on subtly textured warm-white paper. Gently detailed soft fur, handmade edges, restrained washes, premium art-book feeling. Clearly an illustration, not a photograph.
+Composition/framing: Wide 2:1 overall composition, equal left and right panels. Spacious breathing room, uncluttered upper portions, minimal simple background details. No dividing line, no text of any kind.
+Lighting/mood: Soft ambient natural daylight. Left is calm and cautious; right is comfortable and quietly trusting. No exaggerated emotional performance.
+Color palette: Warm ivory, pale concrete gray, warm tan, graphite, muted blush pink with subtle warm sunlight.
+Constraints: Exactly one dog in each panel, visibly the same dog. No people, cages, collars with text, words, letters, logos, watermarks, picture borders, medical equipment, wounds, surgery, blood, gore, dramatic tears, or cartoon 3D style.

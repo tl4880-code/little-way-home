@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="An illustrated gray cat sitting quietly outside">
+<rect width="600" height="600" fill="#eee9df"/>
+<path d="M0 445H600M85 0V445M385 0V445" fill="none" stroke="#dcd6ca" stroke-width="2"/>
+<path d="M0 480Q230 450 600 492V600H0" fill="#e2dcd0"/>
+<ellipse cx="303" cy="509" rx="151" ry="24" fill="#d3cbbc"/>
+<path d="M386 470C502 489 477 391 429 405" fill="none" stroke="#9a9a93" stroke-width="39" stroke-linecap="round"/>
+<path d="M215 467Q209 344 276 320Q355 300 391 416L394 493H214Z" fill="#a6a69f"/>
+<path d="M261 366Q285 337 315 366L340 493H252Z" fill="#e2ded4"/>
+<path d="M236 289L215 185L281 222Q309 215 340 224L390 183L380 284Q380 342 310 353Q237 350 236 289Z" fill="#a6a69f"/>
+<path d="M231 210L242 252L268 235M347 238L375 209L369 256" fill="#d6bdb8"/>
+<path d="M293 227L300 252M318 226L318 249" stroke="#85867f" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="272" cy="287" rx="10" ry="13" fill="#545650"/><ellipse cx="342" cy="287" rx="10" ry="13" fill="#545650"/>
+<circle cx="275" cy="283" r="3" fill="#f8f5ee"/><circle cx="345" cy="283" r="3" fill="#f8f5ee"/>
+<path d="M299 309L313 309L306 317Z" fill="#b78f87"/>
+<path d="M306 317V325M306 325L295 329M306 325L317 329M265 315L221 308M263 325L216 329M346 315L390 308M348 325L395 329" fill="none" stroke="#777970" stroke-width="2" stroke-linecap="round"/>
+<path d="M263 432L254 497M337 433L344 497" stroke="#85867f" stroke-width="3" fill="none"/>
+<path d="M64 459Q69 399 43 380M65 425Q89 402 99 411" fill="none" stroke="#b9baa5" stroke-width="5"/>
+<ellipse cx="42" cy="380" rx="11" ry="20" fill="#b9baa5" transform="rotate(-30 42 380)"/>
+</svg>
