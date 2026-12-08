@@ -1,6 +1,5 @@
 Generation mode: built-in image_gen tool (not CLI).
 Purpose: Illustrative before-and-after example for an animal rescue website prototype. This generated illustration is not a photograph or evidence of a real rescue.
-Source output: /Users/lintongye/.codex/generated_images/01a1e8fa-52e1-7703-95dd-c10d9fb00246/exec-c4c52c31-02e9-4bc1-828a-f52fb02af2cb.png
 Site asset: public/assets/hero-rescue.png
 Usage: Two equal-width panels. The left half represents before care, the right half represents after care. Display the original or use CSS background-position for each half; do not label as actual rescue photos.
 
