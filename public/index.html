@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9f8f4">
+  <meta name="description" content="I'm Tongye, an independent animal rescuer from China. I rescue animals on my own initiative and hope to help every animal find a safe, loving home and a family for life.">
+  <title>Little Way Home — Every rescue has an after.</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/international.css">
+  <link rel="stylesheet" href="/international-home.css">
+  <link rel="stylesheet" href="/brand.css">
+  <link rel="stylesheet" href="/realtime.css">
+  <link rel="stylesheet" href="/home-cover.css">
+  <link rel="stylesheet" href="/donations.css">
+  <link rel="icon" href="/assets/little-way-home-mark.svg" type="image/svg+xml">
+  <script src="/app.js" defer></script>
+  <script src="/international.js" defer></script>
+  <script src="/international-home.js" defer></script>
+  <script src="/socket.io/socket.io.js" defer></script>
+  <script src="/realtime.js" defer></script>
+  <script src="/donations.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#stories">Skip to rescue stories</a>
+  <header class="site-header page-width">
+    <a class="brand little-way-brand" href="#" aria-label="Little Way Home home"><img class="brand-mark" src="/assets/little-way-home-mark.svg" alt="" width="52" height="52"><span class="brand-type"><span class="brand-name">little way home</span><span class="brand-tagline">Rescue. Care. Belong.</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#stories">Their stories</a>
+      <a href="#about">My story</a>
+      <a href="#international">Across borders</a>
+      <a href="#support" class="nav-support">Support <span aria-hidden="true">♡</span></a>
+      <a href="#adoption" class="nav-adoption">Find a friend <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero--illustrated page-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-flower" aria-hidden="true">✳</span> One person. A lot of love.</p>
+        <h1 id="hero-title">Every rescue has an <em>after.</em></h1>
+        <div class="hero-intro">
+          <p class="hero-intro-lead">Hi, I’m Tongye, an independent animal rescuer from China.</p>
+          <p>I rescue animals on my own initiative. Legal protection for companion animals in China is still incomplete, and I want to do what I can to help.</p>
+          <p class="hero-intro-mission">My dream is for every animal to have a safe, loving home and a family for life.</p>
+        </div>
+      </div>
+      <figure class="hero-art hero-family">
+        <img class="hero-family-image" src="/assets/rescue-family-cover-v2.png" alt="Colored-pencil illustration of Tongye sitting among seven dogs and seven cats, with minji, anan and Yuanbao beside her and two angel cats in the upper right." width="1536" height="1024" fetchpriority="high">
+        <figcaption>A little family, with room for more love.</figcaption>
+      </figure>
+      <div class="hero-welcome">
+        <p>I share their stories, care for them through recovery, and help them find a home.</p>
+        <a class="button button-dark" href="#stories">Meet the animals <span aria-hidden="true">↗</span></a>
+        <a class="text-link hero-support-link" href="#support">Support the rescue <span aria-hidden="true">♡</span></a>
+      </div>
+    </section>
+
+    <div class="demo-note page-width"><span aria-hidden="true">↳</span><p>Personal rescue photos. Real lives, ongoing care.</p></div>
+
+    <section class="stories-section page-width" id="stories" aria-labelledby="stories-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Meet them, beyond the first impression</p><h2 id="stories-heading">A life worth<br><em>looking closer at.</em></h2></div>
+        <p>Every rescue has a different story.<br>Follow the photos, the care, and what comes next.</p>
+      </div>
+      <div class="filter-bar">
+        <div class="species-filters" role="group" aria-label="Filter by animal type">
+          <button type="button" class="filter-button active" data-species="all" aria-pressed="true">All animals</button>
+          <button type="button" class="filter-button" data-species="cat" aria-pressed="false">Cats</button>
+          <button type="button" class="filter-button" data-species="dog" aria-pressed="false">Dogs</button>
+        </div>
+        <div class="status-filter"><label for="status-filter">Show</label><select id="status-filter"><option value="all">All stories</option><option value="updates-pending">Updates to come</option><option value="seeking-home">Looking for a home</option><option value="in-care">In care</option><option value="adopted">Adopted</option></select></div>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="animal-grid" class="animal-grid" aria-busy="true"><div class="loading-state"><span class="loading-dot" aria-hidden="true"></span> Gathering their stories…</div></div>
+    </section>
+
+    <section class="care-section page-width" id="care" aria-labelledby="care-heading">
+      <div class="care-header">
+        <div><p class="eyebrow">A small moment, shared</p><h2 id="care-heading">Send a little <em>love.</em></h2></div>
+        <div class="care-presence"><span class="care-connection" id="care-connection" data-connected="false"><span aria-hidden="true"></span><span id="care-connection-label">Connecting…</span></span><span id="care-visitors">Joining the room</span></div>
+      </div>
+      <p class="care-intro">Leave a little encouragement for minji, anan, or 元宝. Everyone here sees it arrive, together.</p>
+      <div class="care-grid" id="care-grid" aria-busy="true"><p class="care-empty" id="care-loading">Gathering a little love…</p></div>
+      <p class="care-feedback" id="care-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+      <div class="care-community"><p class="care-community-label"><span aria-hidden="true">↳</span> A little love, just sent</p><ul id="care-activity" class="care-activity" aria-label="Recent shared encouragement"><li class="care-empty">The next kind hello could be yours.</li></ul></div>
+      <p class="care-note">These are shared words of encouragement, not adoption applications. Ready to offer a home? <a href="#international">Start a conversation <span aria-hidden="true">↗</span></a></p>
+      <noscript><p class="care-note">Turn on JavaScript to join the live encouragement. You can still read the rescue stories above.</p></noscript>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="page-width about-inner">
+        <div class="about-title"><p class="eyebrow">A personal project</p><h2 id="about-heading">The rescue is<br>only the <em>beginning.</em></h2><span class="handdrawn-heart" aria-hidden="true">♡</span></div>
+        <div class="about-copy"><p>I’m Tongye, an independent animal rescuer from China. This is a personal effort I started myself. My dream is to help every animal find a safe, loving home and a family for life. I start with the ones I meet, and stay involved through their treatment, recovery, and search for a home.</p><p>I made Little Way Home to share their lives beyond a before-and-after photo: the small steps, the setbacks, and the care that continues. When they haven’t found a home, I keep caring for them myself.</p><p class="about-question">Why should being inconvenient give people the right to decide an animal’s fate?</p><p>I hope their stories help more people see them as someone worth caring for. Whether you adopt, volunteer, or share a story, you can be part of what happens next.</p><span class="signature">— Tongye</span></div>
+      </div>
+    </section>
+
+    <section class="donation-section page-width" id="support" aria-labelledby="donation-heading">
+      <div class="donation-layout">
+        <div class="donation-copy">
+          <p class="eyebrow">Kindness can come from anywhere</p>
+          <h2 id="donation-heading">Small gifts.<br><em>More care.</em></h2>
+          <p>I rescue stray animals in China on my own. Wherever you are in the world, your support can help me care for them while I look for loving, lasting homes.</p>
+          <p class="donation-purpose-intro">Your support can help with:</p>
+          <ul class="donation-purpose-list">
+            <li class="donation-purpose"><span aria-hidden="true">♡</span><span>Food and daily care</span></li>
+            <li class="donation-purpose"><span aria-hidden="true">✳</span><span>Vet visits and treatment</span></li>
+            <li class="donation-purpose"><span aria-hidden="true">⌂</span><span>A safe place to recover</span></li>
+          </ul>
+          <p class="donation-personal-note">A personal rescue effort, with love from Tongye.</p>
+        </div>
+        <div class="donation-card">
+          <div class="donation-card-header"><p class="donation-card-title">A little help, a lot of heart.</p><span class="donation-status" id="donation-status">Coming soon</span></div>
+          <form id="donation-form" aria-describedby="donation-payment-note">
+            <fieldset id="donation-presets">
+              <legend>Choose a one-time amount <span class="donation-currency-label" id="donation-currency">USD</span></legend>
+              <div class="donation-amount-options">
+                <label class="donation-amount-option"><input type="radio" name="donationAmount" value="5"><span>$5</span></label>
+                <label class="donation-amount-option"><input type="radio" name="donationAmount" value="10" checked><span>$10</span></label>
+                <label class="donation-amount-option"><input type="radio" name="donationAmount" value="15"><span>$15</span></label>
+                <label class="donation-amount-option"><input type="radio" name="donationAmount" value="20"><span>$20</span></label>
+                <label class="donation-amount-option donation-amount-custom"><input type="radio" name="donationAmount" value="custom" aria-controls="donation-custom-wrap"><span>Other amount</span></label>
+              </div>
+            </fieldset>
+            <div class="donation-custom" id="donation-custom-wrap" hidden>
+              <label for="donation-custom">Your amount in US dollars</label>
+              <div class="donation-custom-field"><span aria-hidden="true">$</span><input type="text" id="donation-custom" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="e.g. 25.00" aria-describedby="donation-custom-hint donation-error"></div>
+              <p class="donation-custom-hint" id="donation-custom-hint">Any amount from $0.01 to $99,999.99, with up to two decimal places.</p>
+            </div>
+            <p class="donation-error" id="donation-error" role="alert"></p>
+            <p class="donation-summary" id="donation-summary" role="status" aria-live="polite" aria-atomic="true">One-time contribution · USD 10.00</p>
+            <button type="submit" class="button donation-submit" id="donation-submit" disabled>Donations opening soon</button>
+            <p class="donation-payment-note" id="donation-payment-note">Online donations are not available yet. Thank you for wanting to help.</p>
+            <noscript><p class="donation-payment-note">Enable JavaScript to preview a custom amount. Payments are not open yet.</p></noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="adoption-section page-width" id="adoption" aria-labelledby="adoption-heading">
+      <div class="section-heading"><div><p class="eyebrow">A home, for the long run</p><h2 id="adoption-heading">A small hello.<br><em>A lasting connection.</em></h2></div><p>Adoption starts with getting to know each other.<br>Take your time. Ask questions. Be ready to stay.</p></div>
+      <ol class="adoption-steps">
+        <li><span class="step-number">01</span><h3>Meet their story</h3><p>Look beyond the photos. Read about their personality, recovery, and everyday needs.</p></li>
+        <li><span class="step-number">02</span><h3>Tell me about you</h3><p>Open an animal’s story and leave an adoption inquiry. Share the kind of home you can offer.</p></li>
+        <li><span class="step-number">03</span><h3>Find a good fit</h3><p>For a real listing, we would talk through their needs and arrange a meeting before any decision.</p></li>
+      </ol>
+      <div class="adoption-bottom"><p>Check each story for its latest adoption updates.</p><a class="text-link" href="#stories">Find a story to start with <span aria-hidden="true">↗</span></a></div>
+      <section class="international-home-block" id="international" aria-labelledby="international-heading">
+        <div class="international-home-top">
+          <div class="international-home-copy"><p class="international-label">A little care, a little further</p><h3 id="international-heading">Little journeys.<br><em>Lifelong homes.</em></h3><p>A home can be across the world. Here are two ways to help a rescued dog take the next little step.</p></div>
+          <div class="international-postmark" aria-hidden="true"><span>From China</span><div class="international-postmark-route"><i></i><b>♡</b><i></i></div><span>With care</span></div>
+        </div>
+        <div class="international-home-actions">
+          <article class="international-action-card">
+            <div class="international-card-top"><span class="international-card-pill">A place to belong</span><img src="/assets/home-buddy.svg" alt="" width="120" height="100" loading="lazy"></div>
+            <h4>Open your home.</h4><p>Live abroad and ready to welcome a dog? Tell me about the life you could share.</p>
+            <div class="international-card-bottom"><button type="button" class="button international-card-button" data-international-open="adoption" aria-haspopup="dialog" aria-controls="international-adoption-dialog">Adopt internationally</button></div>
+          </article>
+          <article class="international-action-card international-flight-card">
+            <div class="international-card-top"><span class="international-card-pill">A travel companion</span><img src="/assets/flight-buddy.svg" alt="" width="120" height="100" loading="lazy"></div>
+            <h4>Share your journey.</h4><p>Already flying from China? Your planned trip could help a dog get closer to home.</p>
+            <div class="international-card-bottom"><button type="button" class="button international-card-button" data-international-open="volunteer" aria-haspopup="dialog" aria-controls="international-volunteer-dialog">Become a flight volunteer</button></div>
+          </article>
+        </div>
+        <div class="international-home-footnote"><p class="international-home-note">No adoption fee. Travel costs and requirements are agreed before you commit. Every home and route needs a personal review.</p><details class="international-home-costs"><summary>About travel costs</summary><p>My aim is for adopters to cover only the agreed transport cost. We confirm a written breakdown, including who pays for any documents, permits, quarantine, or other required steps. No payment or booking happens here.</p></details></div>
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="site-footer page-width"><a class="brand little-way-brand" href="#" aria-label="Little Way Home home"><img class="brand-mark" src="/assets/little-way-home-mark.svg" alt="" width="52" height="52"><span class="brand-type"><span class="brand-name">little way home</span><span class="brand-tagline">Rescue. Care. Belong.</span></span></a><p>A story doesn’t end at rescue.</p><a class="footer-across-link" href="#international">Across borders <span aria-hidden="true">↗</span></a><a href="/studio">Manage stories <span aria-hidden="true">↗</span></a></footer>
+
+  <dialog id="animal-dialog" class="animal-dialog" aria-labelledby="animal-dialog-title"><button class="dialog-close" type="button" data-close-dialog="animal-dialog" aria-label="Close animal story">×</button><div id="animal-dialog-body"></div></dialog>
+
+  <dialog id="inquiry-dialog" class="inquiry-dialog" aria-labelledby="inquiry-title">
+    <button class="dialog-close" type="button" data-close-dialog="inquiry-dialog" aria-label="Close adoption inquiry">×</button>
+    <div id="inquiry-form-content">
+      <p class="eyebrow">The first hello</p><h2 id="inquiry-title">Let’s get to know you.</h2><p id="inquiry-intro" class="inquiry-intro"></p><p id="inquiry-demo-note" class="form-demo-note"></p>
+      <form id="inquiry-form">
+        <input type="hidden" name="animalId" id="inquiry-animal-id">
+        <div class="form-row"><div class="form-field"><label for="fullName">Your name <span aria-hidden="true">*</span></label><input id="fullName" name="fullName" autocomplete="name" maxlength="100" required></div><div class="form-field"><label for="city">City <span aria-hidden="true">*</span></label><input id="city" name="city" autocomplete="address-level2" maxlength="100" required></div></div>
+        <div class="form-field"><label for="email">Email <span aria-hidden="true">*</span></label><input type="email" id="email" name="email" autocomplete="email" maxlength="254" required></div>
+        <div class="form-field"><label for="experience">Your experience with animals <span aria-hidden="true">*</span></label><select id="experience" name="experience" required><option value="">Choose an option</option><option value="first-time">This would be my first pet</option><option value="previous">I have cared for pets before</option><option value="current">I currently live with pets</option></select></div>
+        <div class="form-field"><label for="message">A little about your home <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="3" minlength="10" maxlength="2000" placeholder="Your daily routine, who you live with, and anything you’d like to ask." required></textarea></div>
+        <label class="consent-label"><input type="checkbox" name="consent" required><span id="consent-text">I agree to save these details with my inquiry so the rescue organizer can review them.</span></label>
+        <p class="form-privacy">Your inquiry is stored privately on this website. It is not posted publicly or sent by email.</p>
+        <p id="inquiry-error" class="form-error" role="alert"></p>
+        <button type="submit" id="inquiry-submit" class="button button-dark">Save my interest <span aria-hidden="true">↗</span></button>
+      </form>
+    </div>
+    <div id="inquiry-success" class="inquiry-success" hidden><span class="success-mark" aria-hidden="true">✓</span><p class="eyebrow">A first step</p><h2>Your interest is saved.</h2><p id="inquiry-success-message"></p><p id="inquiry-reference" class="inquiry-reference"></p><button type="button" data-close-dialog="inquiry-dialog" class="button button-dark">Back to their stories <span aria-hidden="true">↗</span></button></div>
+  </dialog>
+
+  <dialog id="international-adoption-dialog" class="international-dialog" aria-labelledby="international-adoption-heading" aria-describedby="international-adoption-intro">
+    <button class="dialog-close" type="button" data-close-dialog="international-adoption-dialog" aria-label="Close international adoption form">×</button>
+    <div class="international-dialog-header"><div class="international-dialog-header-top"><p class="international-label">A place to belong</p><img src="/assets/home-buddy.svg" alt="" width="84" height="70"></div><h2 id="international-adoption-heading">Adopt internationally.</h2><p id="international-adoption-intro">Tell me about your home. We’ll review the dog, route, requirements, and travel costs together before any commitment.</p></div>
+    <div class="border-form-card">
+          <form id="international-adoption-form" data-endpoint="/api/international/applications" data-kind="adoption">
+            <p class="border-form-kicker">International adoption interest</p>
+            <p class="border-required-note">Fields marked * are required.</p>
+            <fieldset><legend>01 / About you</legend>
+              <div class="form-row">
+                <div class="form-field"><label for="adopt-name">Your name *</label><input id="adopt-name" name="fullName" autocomplete="name" maxlength="100" required></div>
+                <div class="form-field"><label for="adopt-email">Email *</label><input id="adopt-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+              </div>
+              <div class="form-row">
+                <div class="form-field"><label for="adopt-country">Destination country / region *</label><select id="adopt-country" name="destinationCountry" class="country-select" autocomplete="country" required><option value="">Choose a destination</option></select></div>
+                <div class="form-field"><label for="adopt-city">Destination city *</label><input id="adopt-city" name="destinationCity" autocomplete="address-level2" maxlength="100" required></div>
+              </div>
+              <div class="form-field"><label for="adopt-airport">Preferred arrival airport <span>(optional, 3-letter code)</span></label><input id="adopt-airport" class="airport-input" name="destinationAirport" maxlength="3" pattern="[A-Za-z]{3}" title="Enter a three-letter airport code, such as JFK, or leave blank." placeholder="e.g. JFK" autocapitalize="characters" aria-describedby="adopt-route-note"><p class="field-hint" id="adopt-route-note">Choosing a destination lets me review a possible route; it does not confirm that travel is available.</p></div>
+            </fieldset>
+            <fieldset><legend>02 / The home you can offer</legend>
+              <div class="form-field"><label for="adopt-animal">A dog you’d like to ask about <span>(optional)</span></label><select id="adopt-animal" name="animalId" aria-describedby="adopt-animal-note"><option value="">I’m open to a suitable match</option></select><p class="field-hint" id="adopt-animal-note">These are rescue stories, not confirmed international adoption listings. Availability and travel readiness are reviewed personally.</p></div>
+              <div class="form-row">
+                <div class="form-field"><label for="adopt-experience">Experience with animals *</label><select id="adopt-experience" name="experience" required><option value="">Choose an option</option><option value="first-time">This would be my first pet</option><option value="previous">I have cared for pets before</option><option value="current">I currently live with pets</option></select></div>
+                <div class="form-field"><label for="adopt-timeframe">Your timing *</label><select id="adopt-timeframe" name="timeframe" required><option value="">Choose an option</option><option value="flexible">I’m flexible</option><option value="1-3-months">In 1–3 months</option><option value="3-6-months">In 3–6 months</option><option value="6-plus-months">In 6 months or more</option></select></div>
+              </div>
+              <div class="form-field"><label for="adopt-message">A little about your home *</label><textarea id="adopt-message" name="message" rows="4" minlength="10" maxlength="2000" placeholder="Your routine, who you live with, and how you would welcome a dog." required></textarea></div>
+            </fieldset>
+            <div class="border-consents">
+              <label class="consent-label"><input type="checkbox" name="requirementsAccepted" required><span>I understand that adoption, travel eligibility, and all costs need to be agreed after a personal review. This form does not confirm a placement or journey. *</span></label>
+              <label class="consent-label"><input type="checkbox" name="consent" required><span>I agree to have these details saved for the rescue organizer to review and contact me about this interest. *</span></label>
+            </div>
+            <p class="form-privacy">Your details are not shown publicly. Submitting saves your interest on this website; it does not send an automatic email.</p>
+            <p class="form-error" data-form-error role="alert"></p>
+            <button class="button button-dark" type="submit">Save my adoption interest</button>
+          </form>
+          <div class="border-success" id="adoption-success" tabindex="-1" hidden><span class="success-mark" aria-hidden="true">✓</span><p class="eyebrow">A first hello</p><h3>Your interest is saved.</h3><p>It is ready for a personal review. A home, dog, travel route, and costs still need to be discussed before any commitment.</p><p class="inquiry-reference" data-reference></p><p class="field-hint">No automatic email has been sent.</p><div class="international-success-actions"><button type="button" class="button button-dark" data-close-dialog="international-adoption-dialog">Back to their stories</button><button type="button" class="international-reset-link" data-international-reset="adoption">Send another inquiry</button></div></div>
+    </div>
+  </dialog>
+
+  <dialog id="international-volunteer-dialog" class="international-dialog" aria-labelledby="international-volunteer-heading" aria-describedby="international-volunteer-intro">
+    <button class="dialog-close" type="button" data-close-dialog="international-volunteer-dialog" aria-label="Close flight volunteer form">×</button>
+    <div class="international-dialog-header"><div class="international-dialog-header-top"><p class="international-label">A little help on your way</p><img src="/assets/flight-buddy.svg" alt="" width="84" height="70"></div><h2 id="international-volunteer-heading">Become a flight volunteer.</h2><p id="international-volunteer-intro">Share a flight from China that you’ve booked or are planning. Please wait for an agreed match and travel plan before making arrangements for a dog.</p></div>
+    <div class="border-form-card">
+          <form id="international-volunteer-form" data-endpoint="/api/international/volunteers" data-kind="volunteer">
+            <p class="border-form-kicker">Flight volunteer interest</p>
+            <p class="border-required-note">Fields marked * are required.</p>
+            <fieldset><legend>01 / About you</legend>
+              <div class="form-row"><div class="form-field"><label for="volunteer-name">Your name *</label><input id="volunteer-name" name="fullName" autocomplete="name" maxlength="100" required></div><div class="form-field"><label for="volunteer-email">Email *</label><input id="volunteer-email" name="email" type="email" autocomplete="email" maxlength="254" required></div></div>
+            </fieldset>
+            <fieldset><legend>02 / Your flight from China</legend>
+              <div class="form-row"><div class="form-field"><label for="volunteer-departure-city">Departure city in China *</label><input id="volunteer-departure-city" name="departureCity" maxlength="100" required></div><div class="form-field"><label for="volunteer-departure-airport">Departure airport <span>(optional)</span></label><input id="volunteer-departure-airport" class="airport-input" name="departureAirport" maxlength="3" pattern="[A-Za-z]{3}" title="Enter a three-letter airport code, such as PVG, or leave blank." placeholder="e.g. PVG" autocapitalize="characters"></div></div>
+              <div class="form-row"><div class="form-field"><label for="volunteer-country">Destination country / region *</label><select id="volunteer-country" name="destinationCountry" class="country-select" required><option value="">Choose a destination</option></select></div><div class="form-field"><label for="volunteer-city">Destination city *</label><input id="volunteer-city" name="destinationCity" maxlength="100" required></div></div>
+              <div class="form-row"><div class="form-field"><label for="volunteer-airport">Arrival airport <span>(optional)</span></label><input id="volunteer-airport" class="airport-input" name="destinationAirport" maxlength="3" pattern="[A-Za-z]{3}" title="Enter a three-letter airport code, such as LHR, or leave blank." placeholder="e.g. LHR" autocapitalize="characters"></div><div class="form-field"><label for="volunteer-date">Departure date *</label><input id="volunteer-date" name="departureDate" type="date" required></div></div>
+              <div class="form-row"><div class="form-field"><label for="volunteer-airline">Airline <span>(optional)</span></label><input id="volunteer-airline" name="airline" maxlength="100"></div><div class="form-field"><label for="volunteer-flight-number">Flight number <span>(optional)</span></label><input id="volunteer-flight-number" name="flightNumber" maxlength="30" placeholder="If you know it"></div></div>
+              <div class="form-field"><label for="volunteer-travel-status">Is your flight booked? *</label><select id="volunteer-travel-status" name="travelStatus" required><option value="">Choose an option</option><option value="planning">I’m still planning</option><option value="booked">My flight is booked</option></select></div>
+              <div class="form-field"><label for="volunteer-transit">Stopovers or other route details <span>(optional)</span></label><textarea id="volunteer-transit" name="transitNotes" rows="2" maxlength="1000" placeholder="Any connecting flights, transit airports, or flexibility with your date."></textarea></div>
+            </fieldset>
+            <fieldset><legend>03 / How you can help</legend>
+              <div class="form-field"><label for="volunteer-experience">Experience traveling with animals <span>(optional)</span></label><textarea id="volunteer-experience" name="experience" rows="2" maxlength="1000" placeholder="It’s okay if this would be your first time."></textarea></div>
+              <div class="form-field"><label for="volunteer-message">Anything else you’d like me to know? <span>(optional)</span></label><textarea id="volunteer-message" name="message" rows="2" maxlength="2000"></textarea></div>
+            </fieldset>
+            <div class="border-consents">
+              <label class="consent-label"><input type="checkbox" name="requirementsAccepted" required><span>I understand that my route, the dog’s eligibility, airline approval, responsibilities, and any expenses must be reviewed before a match is confirmed. *</span></label>
+              <label class="consent-label"><input type="checkbox" name="consent" required><span>I agree to have these details saved for the rescue organizer to review and contact me about volunteering. *</span></label>
+            </div>
+            <p class="form-privacy">Your flight and contact details are not shown publicly. No passport details or payment are needed. This form does not send an automatic email.</p>
+            <p class="form-error" data-form-error role="alert"></p>
+            <button class="button button-dark" type="submit">Save my volunteer interest</button>
+          </form>
+          <div class="border-success" id="volunteer-success" tabindex="-1" hidden><span class="success-mark" aria-hidden="true">✓</span><p class="eyebrow">Thank you for offering</p><h3>Your journey is noted.</h3><p>Your details are saved for a personal review. This is not a confirmed match. Please wait for a route and handover plan before making arrangements for a dog.</p><p class="inquiry-reference" data-reference></p><p class="field-hint">No automatic email has been sent.</p><div class="international-success-actions"><button type="button" class="button button-dark" data-close-dialog="international-volunteer-dialog">Back to their stories</button><button type="button" class="international-reset-link" data-international-reset="volunteer">Add another journey</button></div></div>
+    </div>
+  </dialog>
+</body>
+</html>

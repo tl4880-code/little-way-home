@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Across borders studio — Little Way Home</title>
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/international-studio.css">
+  <script src="/international-studio.js" defer></script>
+  <link rel="stylesheet" href="/brand.css">
+  <link rel="icon" href="/assets/little-way-home-mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar"><a class="brand little-way-brand" href="/" aria-label="Little Way Home home"><img class="brand-mark" src="/assets/little-way-home-mark.svg" alt="" width="52" height="52"><span class="brand-type"><span class="brand-name">little way home</span><span class="brand-tagline">Rescue. Care. Belong.</span></span></a><nav aria-label="Studio navigation"><a href="/studio">Story studio</a><a href="/#international">Across borders</a></nav></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">CARE, ACROSS BORDERS</p><h1>A journey together<span>.</span></h1><p class="subtitle">Review adoption interest, find a possible flight, and keep following up.</p></div><p class="privacy">Local owner workspace.<br>Contact details stay in this studio.</p></div>
+    <p class="review-note">A route match is a starting point. Confirm the home, animal's readiness, entry rules, airline acceptance, costs, and handover before arranging travel.</p>
+    <div class="tabs" role="tablist" aria-label="International records">
+      <button class="tab active" id="applications-tab" role="tab" aria-selected="true" aria-controls="applications-panel">Adoption interest <span id="applications-count">0</span></button>
+      <button class="tab" id="volunteers-tab" role="tab" aria-selected="false" aria-controls="volunteers-panel" tabindex="-1">Flight volunteers <span id="volunteers-count">0</span></button>
+    </div>
+    <div class="record-tools"><label for="record-search">Find a person or destination<input type="search" id="record-search" placeholder="Name, country, city, or airport"></label><label for="record-status">Status<select id="record-status"><option value="">All statuses</option><option value="new">New</option><option value="reviewing">Reviewing</option><option value="contacted">Contacted</option><option value="matched">Matched</option><option value="preparing">Preparing</option><option value="completed">Completed</option><option value="closed">Closed</option></select></label><button type="button" class="button secondary" id="refresh-records">Refresh</button></div>
+    <p id="notice" class="notice" role="status" aria-live="polite">Opening your records…</p>
+    <section id="applications-panel" role="tabpanel" aria-labelledby="applications-tab"><div id="applications-list" class="record-list"></div><div id="applications-empty" class="empty-state" hidden><h2>No adoption interest here yet.</h2><p>New international interest forms will appear here. Try clearing your filters.</p></div></section>
+    <section id="volunteers-panel" role="tabpanel" aria-labelledby="volunteers-tab" hidden><div id="volunteers-list" class="record-list"></div><div id="volunteers-empty" class="empty-state" hidden><h2>No flight volunteers here yet.</h2><p>Flight route registrations will appear here. Try clearing your filters.</p></div></section>
+    <footer>Little Way Home <span>A story doesn't end at rescue.</span></footer>
+  </main>
+</body>
+</html>

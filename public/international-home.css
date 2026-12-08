@@ -1,0 +1,76 @@
+/* A small postcard for the next part of each rescue story. */
+.international-story-button{background:transparent;margin-top:14px;max-width:100%;text-align:left;line-height:1.6}
+.international-home-block{--travel-ink:#342c29;--travel-line:#cba9a0;--travel-pink:#efd0c9;--travel-cream:#fffaf3;display:block;margin-top:46px;padding:42px;background:#f2dfda;border:1px solid #e2c8c0;border-radius:30px;scroll-margin-top:28px;color:var(--travel-ink)}
+.international-home-top{display:flex;justify-content:space-between;align-items:center;gap:40px;margin-bottom:29px}
+.international-label{display:inline-block;font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.025em;color:inherit}
+.international-home-copy h3{font-family:var(--serif);font-size:48px;line-height:1.09;letter-spacing:-.035em;margin-top:13px}
+.international-home-copy>p:last-child{font-size:14px;line-height:1.8;max-width:520px;margin-top:18px;color:var(--travel-ink)}
+.international-postmark{flex:0 0 154px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:130px;padding:17px 15px;border:1px dashed #b38a80;border-radius:18px;transform:rotate(7deg);font-size:12px;letter-spacing:.025em;color:var(--travel-ink)}
+.international-postmark-route{display:flex;align-items:center;gap:8px;width:100%}
+.international-postmark-route i{flex:1;border-top:1px dashed #b38a80}
+.international-postmark-route b{font:400 30px/1 Georgia,serif}
+.international-home-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.international-action-card{display:flex;flex-direction:column;position:relative;min-width:0;background:var(--travel-cream);border:1px solid #dcc1b6;border-radius:23px;padding:22px 25px 24px;color:var(--travel-ink)}
+.international-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-height:104px}
+.international-card-pill{display:inline-flex;align-items:center;max-width:190px;background:#f5e7df;border:1px solid #e3cabe;border-radius:100px;padding:6px 10px;font-size:11px;line-height:1.4;margin-top:4px}
+.international-card-top img{flex:0 0 auto;width:120px;height:100px;object-fit:contain;transform:rotate(-4deg)}
+.international-flight-card .international-card-top img{transform:rotate(4deg)}
+.international-action-card h4{font:400 31px/1.2 var(--serif);letter-spacing:-.025em;margin:8px 0 12px;color:var(--travel-ink)}
+.international-action-card>p{font-size:14px;line-height:1.8;max-width:360px;margin:0 0 22px;color:var(--travel-ink)}
+.international-card-bottom{position:relative;border-top:1px dashed #cfb3a7;padding-top:21px;margin-top:auto}
+.international-card-bottom:before,.international-card-bottom:after{content:'';position:absolute;width:13px;height:13px;top:-7px;background:#f2dfda;border-radius:50%}
+.international-card-bottom:before{left:-32px}.international-card-bottom:after{right:-32px}
+.international-home-block .international-card-button{width:100%;min-height:46px;justify-content:center;padding:12px 15px;border:1px solid #bb9388;border-radius:100px;background:#efd0c9;color:var(--travel-ink);font-size:13px;font-weight:500;line-height:1.55;white-space:normal}
+.international-home-block .international-card-button:hover{background:#e7beb5;transform:translateY(-2px)}
+.international-flight-card .international-card-button{background:#f8e9dc}
+.international-flight-card .international-card-button:hover{background:#f0dbc8}
+.international-home-footnote{display:grid;grid-template-columns:1.3fr 1fr;align-items:start;gap:30px;margin-top:24px}
+.international-home-note{font-size:12px;line-height:1.8;color:var(--travel-ink);margin:0;max-width:560px}
+.international-home-costs{font-size:12px;color:var(--travel-ink);line-height:1.8}
+.international-home-costs summary{width:max-content;max-width:100%;cursor:pointer;color:var(--travel-ink);outline-offset:5px}
+.international-home-costs summary:focus-visible{outline:2px solid var(--travel-ink)}
+.international-home-costs p{font-size:12px;line-height:1.8;margin-top:10px;color:var(--travel-ink)}
+
+/* Form dialogs use the same postcard colors, with comfortable reading sizes. */
+.international-dialog{--travel-ink:#342c29;--travel-line:#cba9a0;--travel-cream:#fffaf3;width:min(720px,calc(100% - 32px));max-height:90vh;max-height:90dvh;padding:0;border:1px solid #d9bcb1;border-radius:25px;background:var(--travel-cream);color:var(--travel-ink)}
+.international-dialog>.dialog-close{position:sticky;top:15px;right:auto;margin:15px 15px -49px auto;z-index:5;width:34px;height:34px;border:1px solid #b9988b;background:#fffaf3;color:var(--travel-ink);font-size:25px}
+.international-dialog-header{padding:31px 36px 30px;background:#f2dfda;border-bottom:1px dashed #bc978b}
+.international-dialog-header-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-right:21px;min-height:70px}
+.international-dialog-header-top .international-label{font-size:14px}
+.international-dialog-header-top img{flex:0 0 auto;width:84px;height:70px;object-fit:contain}
+.international-dialog-header h2{font-size:38px;line-height:1.13;margin-top:9px;max-width:570px;color:var(--travel-ink)}
+.international-dialog-header>p:last-child{font-size:14px;line-height:1.8;color:var(--travel-ink);margin-top:16px}
+.international-dialog .border-form-card{padding:27px 30px 32px;border:0;border-radius:0;background:transparent;color:var(--travel-ink)}
+.international-dialog .border-form-kicker{display:none}
+.international-dialog .border-required-note{font-size:14px;color:var(--travel-ink);margin-top:0;margin-bottom:25px}
+.international-dialog .border-form-card fieldset{border:1px solid #e1cfc2;background:#fffdf8;border-radius:15px;padding:18px 19px 2px;margin-bottom:24px;min-width:0}
+.international-dialog .border-form-card legend{width:auto;border:0;background:#f5e6dc;border-radius:100px;padding:5px 11px;margin:0;font-size:14px;line-height:1.5;letter-spacing:0;text-transform:none;color:var(--travel-ink)}
+.international-dialog .border-form-card .form-row{gap:15px}
+.international-dialog .border-form-card .form-field{margin-bottom:20px}
+.international-dialog .border-form-card .form-field label{font-size:14px;line-height:1.5;margin-bottom:8px;color:var(--travel-ink)}
+.international-dialog .border-form-card .form-field label span{font-size:14px;color:var(--travel-ink)}
+.international-dialog .border-form-card .form-field input,.international-dialog .border-form-card .form-field select,.international-dialog .border-form-card .form-field textarea{font-size:16px;min-height:48px;line-height:1.5;padding:10px 12px;border:1px solid #cbb7aa;border-radius:10px;background:#fffefa;color:var(--travel-ink);accent-color:#6f4c40}
+.international-dialog .border-form-card .form-field select{height:48px;padding-right:24px}
+.international-dialog .border-form-card .form-field textarea{min-height:105px}
+.international-dialog .border-form-card .form-field textarea::placeholder{font-size:14px;line-height:1.6;color:#675b53}
+.international-dialog .border-form-card .form-field input::placeholder{color:#675b53}
+.international-dialog .field-hint{font-size:14px;line-height:1.7;color:var(--travel-ink);margin-top:10px}
+.international-dialog .border-consents{gap:18px}
+.international-dialog .border-consents .consent-label{font-size:14px;line-height:1.7;color:var(--travel-ink);gap:11px}
+.international-dialog .border-consents input{width:18px;height:18px;min-height:0;margin-top:3px;accent-color:#6f4c40}
+.international-dialog .border-form-card .form-privacy{font-size:14px;line-height:1.8;color:var(--travel-ink);margin-top:21px}
+.international-dialog .form-error{font-size:14px;line-height:1.7;color:#7f3029}
+.international-dialog .border-form-card form>.button,.international-dialog .international-success-actions>.button{min-height:48px;font-size:14px;justify-content:center;background:#efd0c9;color:var(--travel-ink);border:1px solid #b58d81;border-radius:100px;padding:12px 20px}
+.international-dialog .border-form-card form>.button:hover,.international-dialog .international-success-actions>.button:hover{background:#e7beb5}
+.international-dialog .border-success{padding:20px 4px 12px}
+.international-dialog .border-success .success-mark{background:#f2dfda;border:1px solid #dfb9ac;border-radius:20px;color:var(--travel-ink)}
+.international-dialog .border-success h3{font-size:38px;color:var(--travel-ink)}
+.international-dialog .border-success>p:not(.eyebrow){font-size:14px;color:var(--travel-ink)}
+.international-dialog .border-success .field-hint,.international-dialog .border-success .inquiry-reference{font-size:14px!important}
+.international-dialog .border-success .eyebrow{font-size:14px;letter-spacing:.035em;text-transform:none;color:var(--travel-ink)}
+.international-dialog .international-success-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px;margin-top:27px}
+.international-dialog .international-reset-link{padding:3px 0;background:transparent;border:0;border-bottom:1px solid var(--travel-ink);font-size:14px;line-height:1.7;color:var(--travel-ink)}
+
+@media(max-width:1000px){.international-home-block{padding:32px}.international-home-copy h3{font-size:43px}.international-postmark{flex-basis:135px;min-height:118px}.international-home-actions{gap:18px}.international-action-card{padding-inline:21px}.international-card-top{min-height:100px;gap:4px}.international-card-top img{width:104px;height:92px}.international-card-pill{font-size:10px;padding:6px 8px}.international-action-card h4{font-size:28px}.international-card-bottom:before{left:-28px}.international-card-bottom:after{right:-28px}.international-home-block .international-card-button{font-size:12px}}
+@media(max-width:700px){.international-home-top{gap:22px}.international-home-block{padding:28px}.international-postmark{display:none}.international-home-actions{grid-template-columns:1fr;gap:20px}.international-card-top img{width:120px;height:100px}.international-card-pill{font-size:11px}.international-action-card{padding:20px 24px 23px}.international-action-card h4{font-size:31px}.international-action-card>p{max-width:none}.international-card-bottom:before{left:-31px}.international-card-bottom:after{right:-31px}.international-home-block .international-card-button{font-size:14px}.international-home-footnote{grid-template-columns:1fr;gap:12px}.international-home-note,.international-home-costs,.international-home-costs p{font-size:13px}}
+@media(max-width:600px){.international-home-block{margin-top:34px;padding:25px 19px 24px;border-radius:23px;scroll-margin-top:16px}.international-home-top{margin-bottom:23px}.international-home-copy h3{font-size:39px}.international-home-copy>p:last-child{font-size:14px;margin-top:16px}.international-label{font-size:12px}.international-action-card{padding:18px 20px 21px;border-radius:20px}.international-card-top{min-height:98px}.international-card-top img{width:108px;height:92px}.international-card-pill{max-width:145px;font-size:10px}.international-action-card h4{font-size:29px}.international-card-bottom:before{left:-27px}.international-card-bottom:after{right:-27px}.international-dialog{width:calc(100% - 20px);max-height:94dvh;border-radius:21px}.international-dialog-header{padding:31px 22px 25px}.international-dialog-header-top{gap:10px;padding-right:22px;min-height:64px}.international-dialog-header-top img{width:74px;height:62px}.international-dialog-header-top .international-label{font-size:13px;max-width:170px}.international-dialog-header h2{font-size:32px;max-width:340px;margin-top:10px}.international-dialog .border-form-card{padding:24px 17px 26px}.international-dialog .border-form-card fieldset{padding:16px 13px 0;border-radius:13px}.international-dialog .border-form-card legend{font-size:14px;padding:4px 9px;max-width:100%}.international-dialog .border-form-card .form-row{grid-template-columns:1fr;gap:0}.international-dialog .border-required-note{margin-bottom:24px}.international-dialog .border-success h3{font-size:33px}.international-dialog .international-success-actions{display:grid;justify-items:center;gap:19px}}

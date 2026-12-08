@@ -1,0 +1,14 @@
+/* A small shelter, a little face, a way home. */
+.brand.little-way-brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0;text-decoration:none;color:var(--ink);font-weight:400;letter-spacing:0;line-height:1}
+.little-way-brand .brand-mark{display:block;width:52px;height:52px;flex-shrink:0}
+.little-way-brand .brand-type{display:flex;flex-direction:column;gap:6px}
+.little-way-brand .brand-name{font-family:Georgia,'Times New Roman',serif;font-size:29px;font-weight:400;letter-spacing:-1.1px;line-height:1;white-space:nowrap}
+.little-way-brand .brand-tagline{font-family:Arial,sans-serif;font-size:8px;font-weight:500;line-height:1;letter-spacing:2.15px;text-transform:uppercase;color:#65574f}
+.site-footer .little-way-brand .brand-mark{width:42px;height:42px}
+.site-footer .little-way-brand .brand-name{font-size:25px}
+.site-footer .little-way-brand .brand-tagline{font-size:7px;letter-spacing:1.75px}
+.topbar .little-way-brand .brand-name{font-size:27px}
+.topbar .little-way-brand .brand-mark{width:48px;height:48px}
+@media(max-width:900px){.site-header{gap:24px}.site-header nav{gap:22px}.little-way-brand .brand-name{font-size:26px}.little-way-brand .brand-mark{width:47px;height:47px}.little-way-brand .brand-tagline{font-size:7px;letter-spacing:1.9px}.topbar{flex-wrap:wrap;gap:22px}}
+@media(max-width:600px){.site-header{padding-block:22px;row-gap:23px}.site-header nav{width:100%;gap:12px;justify-content:space-between}.site-header nav a,.site-header .nav-adoption{font-size:11px}.site-header nav>a:nth-child(2){display:block}.little-way-brand .brand-name{font-size:28px}.little-way-brand .brand-mark{width:48px;height:48px}.site-footer .little-way-brand{flex-basis:100%;margin-bottom:6px}.site-footer .little-way-brand .brand-name{font-size:27px}.site-footer .little-way-brand .brand-tagline{font-size:7px}.topbar .little-way-brand .brand-name{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.little-way-brand{transition:none}}

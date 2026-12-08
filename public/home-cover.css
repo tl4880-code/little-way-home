@@ -1,0 +1,119 @@
+/* Keep the whole rescue family visible, including the two angel cats. */
+.hero.hero--illustrated {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-block: 44px 42px;
+  text-align: center;
+}
+
+.hero--illustrated .hero-copy {
+  width: 100%;
+  max-width: 960px;
+}
+
+.hero--illustrated h1 {
+  font-size: clamp(38px, 4.8vw, 66px);
+  line-height: 1.1;
+  margin: 15px 0 17px;
+}
+
+.hero--illustrated .hero-intro {
+  max-width: 800px;
+  margin-inline: auto;
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.hero-intro p + p {
+  margin-top: 14px;
+}
+
+.hero-intro .hero-intro-lead {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.hero-intro .hero-intro-mission {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.hero--illustrated .hero-family {
+  width: 100%;
+  max-width: 960px;
+  padding: 0;
+}
+
+.hero--illustrated .hero-family-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.hero--illustrated .hero-family figcaption {
+  display: block;
+  padding-top: 14px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: .02em;
+  line-height: 1.6;
+  text-transform: none;
+}
+
+.hero-welcome {
+  max-width: 540px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.hero--illustrated .hero-welcome .button {
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .hero.hero--illustrated {
+    gap: 24px;
+    padding-block: 32px;
+  }
+
+  .hero--illustrated h1 {
+    font-size: clamp(36px, 10vw, 52px);
+    margin-block: 14px 16px;
+  }
+
+  .hero--illustrated .hero-intro {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .hero-intro .hero-intro-lead {
+    font-size: 21px;
+  }
+
+  .hero-intro .hero-intro-mission {
+    font-size: 20px;
+  }
+
+  .hero-welcome {
+    font-size: 14px;
+  }
+
+  .hero--illustrated .hero-family-image {
+    border-radius: 7px;
+  }
+
+  .hero--illustrated .hero-family figcaption {
+    font-size: 10px;
+    padding-top: 11px;
+  }
+}
