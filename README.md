@@ -26,6 +26,12 @@ For development, use `npm run dev`. To run the integration tests, use `npm test`
 - Review both lists in `/international-studio.html`, add private notes, change review status and link a possible volunteer with the same destination country.
 - Stories and inquiries persist in `data/rescues.json` using lowdb. Uploaded photos are stored in `public/uploads/`.
 
+## Support preview
+
+The homepage's **Support** section (`/#support`) lets visitors preview a one-time amount in USD: $5, $10, $15, $20, or a custom amount. Amount choices stay in the page only; they are not stored or sent anywhere.
+
+The owner requested the interface first and has not connected a receiving account. The section therefore displays **Coming soon**, and its payment button is disabled. It does not create payments, pledges, receipts, or donation totals. Connect an owner-approved payment provider before enabling a real checkout; never treat an amount selection or a return URL as proof of payment.
+
 ## Add your real rescue stories
 
 1. Open the story studio and choose **Add a story**.
@@ -33,7 +39,7 @@ For development, use `npm run dev`. To run the integration tests, use `npm test`
 3. Write the animal’s story and current needs, and select the right care status.
 4. Add dated follow-up notes. Save, then return to the website.
 
-The public website shows three real rescue stories, in this order: **minji**, **anan**, and **元宝**. Their photographs belong to the owner’s rescue records, and their adoption availability is pending. The illustrated examples remain only in owner data and are not shown on the public website: Xiaohui is the simulated dog case from the class project; Momo and Bean demonstrate adoption states. These examples are not verified rescue or adoption records. Xiaohui’s image is an AI-generated illustration; its prompt is recorded in `public/assets/illustration-notes.txt`. The example cats are SVG illustrations.
+The public website shows three real rescue stories, in this order: **minji**, **anan**, and **元宝**. Their photographs belong to the owner’s rescue records, and their adoption availability is pending. The illustrated examples remain in the dataset and API but are hidden from the public homepage: Xiaohui is the simulated dog case from the class project; Momo and Bean demonstrate adoption states. These examples are not verified rescue or adoption records. Xiaohui’s image is an AI-generated illustration; its prompt is recorded in `public/assets/illustration-notes.txt`. The example cats are SVG illustrations.
 
 ## Local preview and public hosting
 
@@ -83,3 +89,7 @@ The stated model is no adoption fee, with travel costs agreed before commitment.
 `internationalApplications` and `flightVolunteers` are added to the existing lowdb JSON without replacing animal stories or earlier inquiries. All contact details are returned only through the owner API. On public hosting, owner authentication is required; the Railway volume keeps records across deployments.
 
 API routes: `POST /api/international/applications`, `POST /api/international/volunteers`, `GET /api/admin/international`, and `PATCH /api/admin/international/{applications|volunteers}/:id`. On public hosting, owner authentication and the existing studio token are required for owner data routes.
+
+## Final project materials
+
+The December 2026 final is an individual project. See [final documentation](docs/FINAL_PROJECT.md), [current local verification](docs/FINAL_VERIFICATION.md), and [asset and AI credits](docs/ASSET_CREDITS.md). Earlier Week 8/Project 2 packs remain historical and should not be used as the final submission. The full project needs Node-compatible hosting for server APIs and Socket.io; a static-only copy is not a working demo.
