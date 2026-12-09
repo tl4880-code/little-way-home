@@ -2,7 +2,7 @@ import { timingSafeEqual } from 'node:crypto';
 
 export function createAccessPolicy({ production, publicUrl, adminPassword }) {
   const origin = publicUrl ? new URL(publicUrl).origin : '';
-  if (production && !origin) throw new Error('Set PUBLIC_URL or generate a Railway public domain before starting.');
+  if (production && !origin) throw new Error('Set PUBLIC_URL, RENDER_EXTERNAL_URL, or a Railway public domain before starting.');
   if (production && !origin.startsWith('https://')) throw new Error('Public hosting requires an HTTPS PUBLIC_URL.');
   const hosts = new Set(['localhost', '127.0.0.1', '[::1]']);
   if (origin) hosts.add(new URL(origin).hostname);
